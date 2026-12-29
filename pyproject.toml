@@ -5,6 +5,15 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
+[project]
+name = "sourcerunner"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "pydantic~=2.0",
+  "pyyaml~=6.0",
+]
+
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
 markers = [
@@ -53,3 +62,8 @@ load-plugins = [
     "pylint.extensions.typing",
     "pylint.extensions.redefined_variable_type",
 ]
+
+[tool.setuptools]
+packages = ["sourcerunner"]
+# py-modules = ["__init__"] # dash, not underscore
+
